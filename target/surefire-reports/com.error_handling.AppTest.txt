@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.error_handling.AppTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 s -- in com.error_handling.AppTest
